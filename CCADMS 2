@@ -1,0 +1,102 @@
+Parfait. Voici comment ajouter les fichiers :
+
+---
+
+**Sur Chrome Android :**
+
+1. Va sur **github.com/raykuate/Whisperience-**
+2. Clique **"Add file"**
+3. Clique **"Create new file"**
+4. Dans **"Name your file"** tape : `package.json`
+5. Copie-colle le contenu que je te donne ci-dessous
+6. Clique **"Commit changes"**
+
+---
+
+**Fichier 1 — `package.json` :**
+
+```json
+{
+  "name": "ccadms-platform",
+  "version": "2.0.0",
+  "description": "CCADMS Full Platform — Certification, WhatsApp CRM, Admin, SEO",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "type-check": "tsc --noEmit",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:push": "prisma db push",
+    "db:seed": "ts-node prisma/seed.ts",
+    "db:studio": "prisma studio",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@prisma/client": "^7.0.0",
+    "prisma": "^7.0.0",
+    "next-auth": "^4.24.7",
+    "@auth/prisma-adapter": "^2.4.2",
+    "ioredis": "^5.4.1",
+    "openid-client": "^6.1.7",
+    "prom-client": "^15.1.3",
+    "winston": "^3.13.0",
+    "winston-loki": "^6.1.0",
+    "twilio": "^5.3.3",
+    "stripe": "^16.2.0",
+    "@paypal/checkout-server-sdk": "^1.0.3",
+    "nodemailer": "^6.9.14",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.4",
+    "jsbarcode": "^3.11.6",
+    "pdfkit": "^0.15.0",
+    "zod": "^3.23.8",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^10.0.0",
+    "date-fns": "^3.6.0",
+    "next-i18next": "^15.3.1",
+    "i18next": "^23.12.2",
+    "react-i18next": "^15.0.1",
+    "next-sitemap": "^4.2.3",
+    "react-hook-form": "^7.52.2",
+    "@hookform/resolvers": "^3.9.0",
+    "lucide-react": "^0.408.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.4.0",
+    "recharts": "^2.12.7",
+    "framer-motion": "^11.3.8",
+    "react-hot-toast": "^2.4.1",
+    "axios": "^1.7.3",
+    "canvas": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/nodemailer": "^6.4.15",
+    "@types/qrcode": "^1.5.5",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.5.4",
+    "tailwindcss": "^3.4.6",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.40",
+    "ts-node": "^10.9.2",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.0.0"
+  }
+}
+```
+
+---
+
+Dis-moi quand c'est commité et je te donne le fichier 2. On va faire les 97 fichiers ainsi — les plus importants en premier. 🚀
